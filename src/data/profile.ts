@@ -128,7 +128,7 @@ export const profile = {
       role: 'Lead Software Engineer',
       domain: 'Intelligent Communication & Agentic AI',
       current: true,
-      period: 'Oct 2022 — Present',
+      period: 'Oct 2022 — Present · Lead since Jan 2024',
       summary:
         'Leading engineering of customer service and communication technology — from omnichannel ' +
         'messaging infrastructure to AI agents that work across chat and voice.',
@@ -409,7 +409,7 @@ export const profile = {
     phone: undefined as string | undefined,
   },
   links: [
-    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/shafikdotdev/', display: 'linkedin.com/in/shafikdotdev' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/helloshafik/', display: 'linkedin.com/in/helloshafik' },
     { label: 'Blog', url: 'https://eshafik.wordpress.com/', display: 'eshafik.wordpress.com', note: 'earlier writing' },
     { label: 'Technurah', url: 'https://technurah.com/', display: 'technurah.com', note: 'industrial energy monitoring' },
     { label: 'Kids Lab', url: 'https://kidslab.center/', display: 'kidslab.center', note: 'founder' },
@@ -436,7 +436,7 @@ export const journey: JourneyRow[] = [
   { kind: 'node', lane: 0, lanes: [0], title: 'SOLshare', meta: 'Renewable Energy & IoT', when: '2019', cmd: 'experience solshare' },
   { kind: 'node', lane: 0, lanes: [0], title: 'Evaly', meta: 'Digital Commerce', when: '2021', cmd: 'experience evaly' },
   { kind: 'node', lane: 0, lanes: [0], title: 'Strativ', meta: 'Healthcare Technology', when: '2021–22', cmd: 'experience strativ' },
-  { kind: 'node', lane: 0, lanes: [0], title: 'Mevrik', meta: 'Lead Software Engineer · Intelligent Communication', when: 'Oct 2022', cmd: 'experience mevrik' },
+  { kind: 'node', lane: 0, lanes: [0], title: 'Mevrik', meta: 'Senior → Lead Software Engineer (Jan 2024) · Intelligent Communication', when: 'Oct 2022', cmd: 'experience mevrik' },
   { kind: 'fork', from: 0, to: 1, lanes: [0] },
   { kind: 'node', lane: 1, lanes: [0, 1], title: 'M.Sc. Computer Science', meta: 'Jahangirnagar University', when: '2024', cmd: 'education masters', tag: 'cs' },
   { kind: 'merge', from: 1, to: 0, lanes: [0] },
